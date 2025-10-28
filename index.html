@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aku Minta Maaf 💖</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffe6f2, #e6e6ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 30px;
+      max-width: 350px;
+      transition: all 0.3s;
+    }
+
+    h2 {
+      color: #ff3399;
+      font-size: 1.5em;
+    }
+
+    p {
+      color: #444;
+      font-size: 1em;
+      margin: 10px 0 20px;
+    }
+
+    button {
+      border: none;
+      border-radius: 10px;
+      padding: 12px 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background-color: #ff66b2;
+      color: white;
+      margin-right: 10px;
+    }
+
+    .yes:hover {
+      background-color: #ff3399;
+      transform: scale(1.05);
+    }
+
+    .no {
+      background-color: #eee;
+      color: #444;
+    }
+
+    .no:hover {
+      background-color: #ddd;
+      transform: scale(1.05);
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="card">
+    <h2>Aku minta maaf 🥺💖</h2>
+    <p>Aku beneran gak bermaksud bikin kamu kesel.<br>Maafin aku, ya? 😢</p>
+    <button class="yes" onclick="maafin()">Maafin 💞</button>
+    <button class="no" onclick="enggak()">Enggak 😔</button>
+  </div>
+
+  <script>
+    function maafin() {
+      document.getElementById("card").innerHTML = `
+        <h2>Yeay! 😍💗</h2>
+        <p>Makasih udah maafin aku, kamu emang paling baik! 💖</p>
+      `;
+    }
+
+    function enggak() {
+      alert("Yakin nggak mau maafin? 😭");
+    }
+  </script>
+
+</body>
+</html>
